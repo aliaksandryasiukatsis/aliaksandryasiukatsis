@@ -11,6 +11,8 @@ Most of my work starts with the same question: **what happens when hardware beha
 ### 1. [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) · *macOS menu-bar companion & zero-root hardware monitor* (`Swift 6 · GPLv3`)
 Keep **your own pet** running in your macOS menu bar all day (`0.0–0.1% CPU`, `~25 MB RAM`, built-in **Pet Studio**), backed by native `P`/`E` core telemetry, plain-English explanations of ~65 macOS processes, and a zero-root **Hardware & Ports** inspector (USB-C/Thunderbolt topology, E-Marker cable ratings, SSD SMART, EDID refresh diagnostics, Dock A→B checks, and honest watts).
 
+> **[Does local AI slow down Swift?](https://github.com/aliaksandryasiukatsis/purrcore/blob/codex/mac-under-load/docs/mac-under-load-study.md)** On an M4 Mac mini, the first run took longer in all six pairs — even when we reversed the order. [Try Mac Under Load without a model](https://github.com/aliaksandryasiukatsis/purrcore/blob/codex/mac-under-load/docs/mac-under-load.md) · [Инструкция на русском](https://github.com/aliaksandryasiukatsis/purrcore/blob/codex/mac-under-load/docs/mac-under-load.md#по-русски). **Source only** (macOS 14+, Swift 6). The cask below installs the menu bar app, not this experiment.
+
 ```sh
 brew install --cask aliaksandryasiukatsis/tap/purrcore
 ```
